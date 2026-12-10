@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Used trucks, construction machinery and transport vehicles for sale: searchable inventory, financing calculator, delivery across Europe.">
+  <title>IronHaus — Trucks, Construction & Transport Vehicles</title>
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <!-- ==================== NAVIGATION SECTION ==================== -->
+  <section id="cs-nav-section" class="cs-section cs-nav-section" data-cs-section="navigation">
+    <nav class="navbar navbar-dark navbar-expand-lg cs-navbar" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand cs-brand" href="#cs-hero-section">IRON<span>HAUS</span></a>
+
+        <button class="navbar-toggler cs-menu-toggle" type="button"
+                data-bs-toggle="collapse" data-bs-target="#cs-main-menu"
+                aria-controls="cs-main-menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div id="cs-main-menu" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#cs-hero-section" data-i18n="nav.home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cs-inventory-section" data-i18n="nav.inventory">Inventory</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cs-gallery-section" data-i18n="nav.gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cs-stats-section" data-i18n="nav.specs">Featured</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cs-finance-section" data-i18n="nav.finance">Financing</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cs-dealer-section" data-i18n="nav.dealer">Dealership</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cs-contact-section" data-i18n="nav.contact">Contact</a></li>
+            <li class="nav-item">
+              <button id="cs-language-toggle" class="btn btn-sm cs-language-btn" type="button" aria-label="Auf Deutsch wechseln">DE</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </section>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="cs-hero-section" class="cs-section cs-hero-section" data-cs-section="hero">
+    <div class="cs-hero-overlay"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-75 py-5">
+        <div class="col-lg-7">
+          <span class="cs-eyebrow" data-i18n="hero.eyebrow">IN STOCK · INSPECTED & READY TO WORK</span>
+          <h1 class="display-2 fw-bold text-white mt-3">2022 Volvo <span>FH 460</span></h1>
+          <p class="lead text-white-50 col-lg-10" data-i18n="hero.text">
+            A long-haul tractor unit with automated I-Shift gearbox, Globetrotter sleeper cab and a full service history — ready to go on the road tomorrow.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#cs-contact-section" class="btn btn-primary btn-lg px-4" data-vehicle="2022 Volvo FH 460" data-i18n="hero.cta">Request a Viewing</a>
+            <a href="#cs-inventory-section" class="btn btn-outline-light btn-lg px-4" data-i18n="hero.browse">Browse Inventory</a>
+          </div>
+        </div>
+        <div class="col-lg-5 mt-5 mt-lg-0">
+          <div class="cs-price-card">
+            <small data-i18n="hero.priceLabel">ASKING PRICE</small>
+            <div class="cs-price">€74,900</div>
+            <div class="row g-2 mt-2">
+              <div class="col-6"><span>2022</span><small data-i18n="hero.year">Model year</small></div>
+              <div class="col-6"><span>312,000 km</span><small data-i18n="hero.mileage">Mileage</small></div>
+            </div>
+            <a href="#cs-finance-section" class="btn btn-dark w-100 mt-3" data-finance-price="74900" data-i18n="hero.finance">Calculate financing</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TRUST BAR ==================== -->
+  <section id="cs-trust-section" class="cs-section cs-trust-section" data-cs-section="trust">
+    <div class="container">
+      <div class="row g-0 text-center">
+        <div class="col-6 col-lg-3 cs-trust-item"><strong><span data-count="250">250</span>+</strong><small data-i18n="trust.stock">Vehicles in stock</small></div>
+        <div class="col-6 col-lg-3 cs-trust-item"><strong data-count="120">120</strong><small data-i18n="trust.inspection">Point inspection</small></div>
+        <div class="col-6 col-lg-3 cs-trust-item"><strong data-count="12">12</strong><small data-i18n="trust.warranty">Months warranty</small></div>
+        <div class="col-6 col-lg-3 cs-trust-item"><strong data-count="27">27</strong><small data-i18n="trust.countries">EU countries delivered</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CATEGORIES SECTION ==================== -->
+  <section id="cs-categories-section" class="cs-section cs-categories-section py-5" data-cs-section="categories">
+    <div class="container">
+      <div class="cs-section-heading">
+        <span class="cs-eyebrow">01 · <span data-i18n="cat.eyebrow">SHOP BY CATEGORY</span></span>
+        <h2 data-i18n="cat.title">The right machine for the job.</h2>
+      </div>
+      <div class="row g-4 mt-1">
+        <div class="col-md-4">
+          <a href="#cs-inventory-section" class="cs-cat-tile" data-filter="trucks">
+            <img src="https://images.unsplash.com/photo-1682033239272-6b60b828a9a2?auto=format&fit=crop&w=900&q=80" alt="Heavy truck on the highway" loading="lazy">
+            <div class="cs-cat-body"><h3 data-i18n="filter.trucks">Trucks</h3><p data-i18n="cat.trucksD">Tractor units, rigid trucks and heavy haulers.</p><span><b data-cat-count="trucks">0</b> <span data-i18n="cat.units">vehicles</span> →</span></div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="#cs-inventory-section" class="cs-cat-tile" data-filter="construction">
+            <img src="https://images.unsplash.com/photo-1680463990599-9d318aaecf71?auto=format&fit=crop&w=900&q=80" alt="Excavator in an open pit" loading="lazy">
+            <div class="cs-cat-body"><h3 data-i18n="filter.construction">Construction</h3><p data-i18n="cat.constructionD">Excavators, loaders and earthmoving machinery.</p><span><b data-cat-count="construction">0</b> <span data-i18n="cat.units">vehicles</span> →</span></div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="#cs-inventory-section" class="cs-cat-tile" data-filter="transport">
+            <img src="https://images.unsplash.com/photo-1579992822406-2092a7bd5a36?auto=format&fit=crop&w=900&q=80" alt="White delivery van" loading="lazy">
+            <div class="cs-cat-body"><h3 data-i18n="filter.transport">Transport</h3><p data-i18n="cat.transportD">Cargo vans, box trucks and delivery fleet vehicles.</p><span><b data-cat-count="transport">0</b> <span data-i18n="cat.units">vehicles</span> →</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALLERY SECTION ==================== -->
+  <section id="cs-gallery-section" class="cs-section cs-gallery-section py-5" data-cs-section="gallery">
+    <div class="container">
+      <div class="cs-section-heading">
+        <span class="cs-eyebrow">02 · <span data-i18n="gallery.eyebrow">FROM OUR YARD</span></span>
+        <h2 data-i18n="gallery.title">Trucks, machines & vans in focus.</h2>
+      </div>
+
+      <div class="cs-gallery-shell">
+        <div class="cs-gallery-main-wrap">
+          <img id="cs-gallery-main" class="cs-gallery-main" src="https://images.unsplash.com/photo-1734903251828-b8d4c0423e56?auto=format&fit=crop&w=1800&q=85" alt="Semi truck on a winding mountain road">
+          <button id="cs-gallery-prev" class="cs-gallery-arrow cs-gallery-prev" type="button" aria-label="Previous image">‹</button>
+          <button id="cs-gallery-next" class="cs-gallery-arrow cs-gallery-next" type="button" aria-label="Next image">›</button>
+          <div id="cs-gallery-counter" class="cs-gallery-counter">1 / 7</div>
+        </div>
+        <div id="cs-gallery-thumbs" class="cs-gallery-thumbs" role="list" aria-label="Vehicle image thumbnails"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== STATS / FEATURES SECTION ==================== -->
+  <section id="cs-stats-section" class="cs-section cs-stats-section py-5" data-cs-section="stats">
+    <div class="container">
+      <div class="cs-section-heading text-center mx-auto">
+        <span class="cs-eyebrow">03 · <span data-i18n="stats.eyebrow">FEATURED VEHICLE · VOLVO FH 460</span></span>
+        <h2 data-i18n="stats.title">Built to haul. Ready to earn.</h2>
+      </div>
+
+      <div class="row g-3 mt-4">
+        <div class="col-6 col-lg-3"><article class="cs-stat-card"><strong>460</strong><span>hp</span><small data-i18n="stats.power">Maximum power</small></article></div>
+        <div class="col-6 col-lg-3"><article class="cs-stat-card"><strong>2,300</strong><span>Nm</span><small data-i18n="stats.torque">Peak torque</small></article></div>
+        <div class="col-6 col-lg-3"><article class="cs-stat-card"><strong>13</strong><span>L</span><small data-i18n="stats.disp">Engine displacement</small></article></div>
+        <div class="col-6 col-lg-3"><article class="cs-stat-card"><strong>12</strong><span data-i18n="stats.gearsUnit">gears</span><small data-i18n="stats.gears">Automated I-Shift</small></article></div>
+      </div>
+
+      <div class="row g-4 mt-4">
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>⚙️ <span data-i18n="f1.t">I-Shift gearbox</span></b><p data-i18n="f1.d">Automated 12-speed transmission for smooth shifts and lower fuel use.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>🛏 <span data-i18n="f2.t">Globetrotter sleeper cab</span></b><p data-i18n="f2.d">Full-length bunk, storage lockers and a fridge for comfortable long-haul rest.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>🛡 <span data-i18n="f3.t">Driver assistance</span></b><p data-i18n="f3.d">Adaptive cruise control, lane keeping and emergency braking assistance.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>🌿 <span data-i18n="f4.t">Euro 6 emissions</span></b><p data-i18n="f4.d">Clean-running engine that meets current low-emission zone requirements.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>🛑 <span data-i18n="f5.t">Engine brake</span></b><p data-i18n="f5.d">Powerful exhaust brake for confident control on long descents with heavy loads.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>📋 <span data-i18n="f6.t">Full service history</span></b><p data-i18n="f6.d">Documented maintenance and a 120-point inspection report available on request.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIDEO SECTION ==================== -->
+  <section id="cs-video-section" class="cs-section cs-video-section py-5" data-cs-section="video">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <div class="ratio ratio-16x9 cs-video-frame">
+            <iframe src="https://www.youtube.com/embed/KbFIL8I6k0I"
+                    title="Vehicle presentation video"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <span class="cs-eyebrow">04 · <span data-i18n="video.eyebrow">WALKAROUND</span></span>
+          <h2 class="text-white mt-2" data-i18n="video.title">Inspect it before you visit.</h2>
+          <p class="text-white-50" data-i18n="video.text">See the cab, engine bay, chassis and bodywork in a short walkaround presentation.</p>
+          <a href="#cs-contact-section" class="btn btn-primary mt-2" data-i18n="video.cta">Book an Appointment</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INVENTORY SECTION ==================== -->
+  <section id="cs-inventory-section" class="cs-section cs-inventory-section py-5" data-cs-section="inventory">
+    <div class="container">
+      <div class="cs-section-heading">
+        <span class="cs-eyebrow">05 · <span data-i18n="inv.eyebrow">INVENTORY</span></span>
+        <h2 data-i18n="inv.title">Vehicles in stock.</h2>
+      </div>
+
+      <div class="cs-inv-toolbar mt-4">
+        <div id="cs-filter-chips" class="cs-chips" role="group" aria-label="Category filter">
+          <button type="button" class="cs-chip is-active" data-filter="all" data-i18n="filter.all">All</button>
+          <button type="button" class="cs-chip" data-filter="trucks" data-i18n="filter.trucks">Trucks</button>
+          <button type="button" class="cs-chip" data-filter="construction" data-i18n="filter.construction">Construction</button>
+          <button type="button" class="cs-chip" data-filter="transport" data-i18n="filter.transport">Transport</button>
+        </div>
+        <div class="cs-inv-controls">
+          <input id="cs-inv-search" class="form-control" type="search" data-i18n-placeholder="inv.search" placeholder="Search make or model..." aria-label="Search vehicles">
+          <select id="cs-inv-sort" class="form-select" aria-label="Sort vehicles">
+            <option value="default" data-i18n="sort.default">Featured</option>
+            <option value="priceAsc" data-i18n="sort.priceAsc">Price: low to high</option>
+            <option value="priceDesc" data-i18n="sort.priceDesc">Price: high to low</option>
+            <option value="yearDesc" data-i18n="sort.yearDesc">Newest first</option>
+          </select>
+        </div>
+      </div>
+      <p class="small text-secondary mt-3 mb-3" id="cs-inv-count" aria-live="polite"></p>
+
+      <div id="cs-inventory-grid" class="row g-4"></div>
+      <p id="cs-inv-empty" class="text-center text-secondary py-5 d-none" data-i18n="inv.empty">No vehicles match your search.</p>
+    </div>
+  </section>
+
+  <!-- ==================== SIMILAR / JUST ARRIVED SECTION ==================== -->
+  <section id="cs-similar-section" class="cs-section cs-similar-section py-5" data-cs-section="similar">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-4">
+        <div class="cs-section-heading mb-0">
+          <span class="cs-eyebrow">06 · <span data-i18n="new.eyebrow">JUST ARRIVED</span></span>
+          <h2 data-i18n="new.title">Fresh arrivals.</h2>
+        </div>
+        <div class="d-none d-md-flex gap-2">
+          <button class="btn btn-outline-dark cs-similar-control" data-direction="left" type="button" aria-label="Scroll left">←</button>
+          <button class="btn btn-outline-dark cs-similar-control" data-direction="right" type="button" aria-label="Scroll right">→</button>
+        </div>
+      </div>
+      <div id="cs-similar-track" class="cs-similar-track"></div>
+    </div>
+  </section>
+
+  <!-- ==================== FINANCING SECTION ==================== -->
+  <section id="cs-finance-section" class="cs-section cs-finance-section py-5" data-cs-section="finance">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-5">
+          <span class="cs-eyebrow">07 · <span data-i18n="fin.eyebrow">FINANCING</span></span>
+          <h2 class="text-white mt-2" data-i18n="fin.title">Plan your monthly payment.</h2>
+          <p class="text-white-50" data-i18n="fin.text">Adjust price, down payment and term to see an indicative instalment. Our team will prepare a binding financing or leasing offer.</p>
+          <a href="#cs-contact-section" class="btn btn-primary" data-interest="Financing / leasing" data-i18n="fin.cta">Request an offer</a>
+        </div>
+        <div class="col-lg-7">
+          <div class="cs-calc">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="cs-fin-price" class="form-label"><span data-i18n="fin.price">Vehicle price (€)</span></label>
+                <input id="cs-fin-price" class="form-control" type="number" min="1000" step="100" value="74900">
+              </div>
+              <div class="col-md-6">
+                <label for="cs-fin-rate" class="form-label"><span data-i18n="fin.rate">Interest rate (% p.a.)</span></label>
+                <input id="cs-fin-rate" class="form-control" type="number" min="0" max="25" step="0.1" value="5.9">
+              </div>
+              <div class="col-md-6">
+                <label for="cs-fin-down" class="form-label"><span data-i18n="fin.down">Down payment</span>: <b id="cs-fin-down-out">20%</b></label>
+                <input id="cs-fin-down" class="form-range" type="range" min="0" max="60" step="5" value="20">
+              </div>
+              <div class="col-md-6">
+                <label for="cs-fin-term" class="form-label" data-i18n="fin.term">Term (months)</label>
+                <select id="cs-fin-term" class="form-select">
+                  <option>12</option><option>24</option><option>36</option><option selected>48</option><option>60</option><option>72</option>
+                </select>
+              </div>
+            </div>
+            <div class="cs-calc-result mt-4">
+              <small data-i18n="fin.monthly">Estimated monthly payment</small>
+              <div id="cs-fin-monthly" class="cs-calc-monthly">—</div>
+              <div class="row g-2 mt-1">
+                <div class="col-4"><small data-i18n="fin.financed">Amount financed</small><b id="cs-fin-financed">—</b></div>
+                <div class="col-4"><small data-i18n="fin.interest">Total interest</small><b id="cs-fin-interest">—</b></div>
+                <div class="col-4"><small data-i18n="fin.total">Total cost</small><b id="cs-fin-total">—</b></div>
+              </div>
+            </div>
+            <p class="small mb-0 mt-3 text-secondary" data-i18n="fin.note">Illustrative calculation only. Final terms depend on credit approval.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES SECTION ==================== -->
+  <section id="cs-services-section" class="cs-section cs-services-section py-5" data-cs-section="services">
+    <div class="container">
+      <div class="cs-section-heading text-center mx-auto">
+        <span class="cs-eyebrow">08 · <span data-i18n="svc.eyebrow">SERVICES</span></span>
+        <h2 data-i18n="svc.title">More than a sale.</h2>
+      </div>
+      <div class="row g-4 mt-3">
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>🔍 <span data-i18n="s1.t">120-point inspection</span></b><p data-i18n="s1.d">Every vehicle is checked by our technicians before it is listed.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>🚚 <span data-i18n="s2.t">Delivery across Europe</span></b><p data-i18n="s2.d">We arrange transport and export paperwork to your yard or site.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>🛡 <span data-i18n="s3.t">Up to 12 months warranty</span></b><p data-i18n="s3.d">Optional extended cover for engine, drivetrain and hydraulics.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>💶 <span data-i18n="s4.t">Financing & leasing</span></b><p data-i18n="s4.d">Flexible plans for single vehicles and complete fleets.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>🔄 <span data-i18n="s5.t">Trade-in</span></b><p data-i18n="s5.d">We value your current truck or machine and offset it against your purchase.</p></div></div>
+        <div class="col-md-6 col-lg-4"><div class="cs-feature-card"><b>🔧 <span data-i18n="s6.t">Service & spare parts</span></b><p data-i18n="s6.d">Maintenance, wear parts and mobile service for your fleet.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ SECTION ==================== -->
+  <section id="cs-faq-section" class="cs-section cs-faq-section py-5" data-cs-section="faq">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <span class="cs-eyebrow">09 · <span data-i18n="faq.eyebrow">FAQ</span></span>
+          <h2 class="mt-2" data-i18n="faq.title">Good to know.</h2>
+          <p class="text-secondary" data-i18n="faq.text">Can't find your answer? Send us an enquiry below.</p>
+        </div>
+        <div class="col-lg-8">
+          <div class="accordion cs-accordion" id="cs-faq">
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#cs-faq-1" aria-expanded="true" aria-controls="cs-faq-1" data-i18n="q1">Can I inspect a vehicle before buying?</button></h3>
+              <div id="cs-faq-1" class="accordion-collapse collapse show" data-bs-parent="#cs-faq"><div class="accordion-body" data-i18n="a1">Yes. Book an appointment at our yard in Dresden, or ask for a live video inspection and the full inspection report.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cs-faq-2" aria-expanded="false" aria-controls="cs-faq-2" data-i18n="q2">Do you deliver and handle export documents?</button></h3>
+              <div id="cs-faq-2" class="accordion-collapse collapse" data-bs-parent="#cs-faq"><div class="accordion-body" data-i18n="a2">We organise delivery within Europe and can prepare export documents and registration support on request.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cs-faq-3" aria-expanded="false" aria-controls="cs-faq-3" data-i18n="q3">Is a warranty included?</button></h3>
+              <div id="cs-faq-3" class="accordion-collapse collapse" data-bs-parent="#cs-faq"><div class="accordion-body" data-i18n="a3">Most vehicles include a limited warranty. Extended cover for up to 12 months is available — ask for the terms of the specific vehicle.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cs-faq-4" aria-expanded="false" aria-controls="cs-faq-4" data-i18n="q4">Do you accept trade-ins?</button></h3>
+              <div id="cs-faq-4" class="accordion-collapse collapse" data-bs-parent="#cs-faq"><div class="accordion-body" data-i18n="a4">Yes. Send us photos and the key data of your current vehicle and we will prepare a valuation.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cs-faq-5" aria-expanded="false" aria-controls="cs-faq-5" data-i18n="q5">Can you finance a whole fleet?</button></h3>
+              <div id="cs-faq-5" class="accordion-collapse collapse" data-bs-parent="#cs-faq"><div class="accordion-body" data-i18n="a5">Yes. We work with leasing partners for single vehicles as well as multi-vehicle packages.</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DEALERSHIP SECTION ==================== -->
+  <section id="cs-dealer-section" class="cs-section cs-dealer-section py-5" data-cs-section="dealer">
+    <div class="container">
+      <div class="row g-0 cs-dealer-shell">
+        <div class="col-lg-6">
+          <div class="cs-map-wrap">
+            <iframe
+              src="https://www.google.com/maps?q=Prager+Strasse+2,+01069+Dresden,+Germany&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="IronHaus yard location"></iframe>
+          </div>
+        </div>
+        <div class="col-lg-6 p-4 p-lg-5">
+          <span class="cs-eyebrow">10 · <span data-i18n="dealer.eyebrow">VISIT OUR YARD</span></span>
+          <h2 class="mt-2" data-i18n="dealer.title">IronHaus Dresden.</h2>
+          <p class="text-secondary" data-i18n="dealer.text">Walk the yard, inspect the vehicles in person and talk to our team about financing, delivery and trade-in.</p>
+          <address class="cs-address mt-4">
+            <strong>IronHaus Dresden</strong><br>
+            Prager Straße 2<br>
+            01069 Dresden, Germany<br><br>
+            <a href="tel:+493511234567">+49 351 123 4567</a><br>
+            <a href="mailto:sales@ironhaus-demo.de">sales@ironhaus-demo.de</a>
+          </address>
+          <a class="btn btn-dark mt-2" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/search/?api=1&query=Prager+Strasse+2,+01069+Dresden,+Germany"
+             data-i18n="dealer.directions">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SOCIAL SECTION ==================== -->
+  <section id="cs-social-section" class="cs-section cs-social-section py-5" data-cs-section="social">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-4">
+          <span class="cs-eyebrow">11 · <span data-i18n="social.eyebrow">SOCIAL</span></span>
+          <h2 data-i18n="social.title">Follow the fleet.</h2>
+          <p class="text-secondary" data-i18n="social.text">New arrivals, handovers and behind-the-scenes from our workshop.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-dark" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a class="btn btn-outline-dark" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+            <a class="btn btn-outline-dark" href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="cs-instagram-grid">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1768053823555-b75cd4ead6c4?auto=format&fit=crop&w=600&q=80" alt="Instagram preview 1: excavator" loading="lazy"></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1734903251828-b8d4c0423e56?auto=format&fit=crop&w=600&q=80" alt="Instagram preview 2: semi truck" loading="lazy"></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1660367439240-d38cb03a4365?auto=format&fit=crop&w=600&q=80" alt="Instagram preview 3: heavy machinery" loading="lazy"></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1760727466072-598be6b318ee?auto=format&fit=crop&w=600&q=80" alt="Instagram preview 4: delivery truck" loading="lazy"></a>
+          </div>
+          <small class="text-secondary d-block mt-2" data-i18n="social.note">Preview tiles — connect the official Instagram API/widget for a live feed.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section id="cs-contact-section" class="cs-section cs-contact-section py-5" data-cs-section="contact">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-xl-9">
+          <div class="cs-contact-shell">
+            <div class="row g-0">
+              <div class="col-lg-5 cs-contact-intro p-4 p-lg-5">
+                <span class="cs-eyebrow">12 · <span data-i18n="contact.eyebrow">LET'S TALK</span></span>
+                <h2 class="text-white mt-2" data-i18n="contact.title">Ready to put it to work?</h2>
+                <p class="text-white-50" data-i18n="contact.text">Send an enquiry and our sales team will contact you about availability, financing and delivery.</p>
+                <div class="mt-4">
+                  <div class="cs-contact-detail"><span data-i18n="contact.vehicle">Vehicle</span><b id="cs-contact-vehicle">2022 Volvo FH 460</b></div>
+                  <div class="cs-contact-detail"><span data-i18n="contact.sales">Sales</span><b>+49 351 123 4567</b></div>
+                </div>
+              </div>
+
+              <div class="col-lg-7 p-4 p-lg-5 bg-white">
+                <form id="cs-contact-form" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="cs-name" class="form-label"><span data-i18n="form.name">Full name</span> *</label>
+                      <input id="cs-name" name="name" class="form-control" type="text" autocomplete="name" required>
+                      <div class="invalid-feedback" data-i18n="form.nameErr">Please enter your name.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="cs-email" class="form-label"><span data-i18n="form.email">Email</span> *</label>
+                      <input id="cs-email" name="email" class="form-control" type="email" autocomplete="email" required>
+                      <div class="invalid-feedback" data-i18n="form.emailErr">Please enter a valid email.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="cs-phone" class="form-label" data-i18n="form.phone">Phone</label>
+                      <input id="cs-phone" name="phone" class="form-control" type="tel" autocomplete="tel">
+                    </div>
+                    <div class="col-md-6">
+                      <label for="cs-company" class="form-label" data-i18n="form.company">Company</label>
+                      <input id="cs-company" name="company" class="form-control" type="text" autocomplete="organization">
+                    </div>
+                    <div class="col-md-6">
+                      <label for="cs-interest" class="form-label" data-i18n="form.interest">I'm interested in</label>
+                      <select id="cs-interest" name="interest" class="form-select">
+                        <option value="Viewing / inspection" data-i18n="opt.viewing">Viewing / inspection</option>
+                        <option value="Vehicle availability" data-i18n="opt.availability">Vehicle availability</option>
+                        <option value="Financing / leasing" data-i18n="opt.financing">Financing / leasing</option>
+                        <option value="Trade-in" data-i18n="opt.tradein">Trade-in</option>
+                        <option value="Delivery / export" data-i18n="opt.delivery">Delivery / export</option>
+                        <option value="General enquiry" data-i18n="opt.general">General enquiry</option>
+                      </select>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="cs-date" class="form-label" data-i18n="form.date">Preferred date</label>
+                      <input id="cs-date" name="date" class="form-control" type="date">
+                    </div>
+                    <div class="col-12">
+                      <label for="cs-time" class="form-label" data-i18n="form.time">Preferred time</label>
+                      <select id="cs-time" name="time" class="form-select">
+                        <option value="Morning" data-i18n="opt.morning">Morning</option>
+                        <option value="Afternoon" data-i18n="opt.afternoon">Afternoon</option>
+                        <option value="Evening" data-i18n="opt.evening">Evening</option>
+                      </select>
+                    </div>
+                    <div class="col-12">
+                      <label for="cs-message" class="form-label" data-i18n="form.message">Message</label>
+                      <textarea id="cs-message" name="message" class="form-control" rows="4" data-i18n-placeholder="form.placeholder" placeholder="Tell us what you need: vehicle, use case, budget, delivery location..."></textarea>
+                    </div>
+                    <div class="col-12">
+                      <div class="form-check">
+                        <input id="cs-consent" name="consent" class="form-check-input" type="checkbox" required>
+                        <label class="form-check-label" for="cs-consent"><span data-i18n="form.consent">I agree to be contacted about this enquiry.</span> *</label>
+                        <div class="invalid-feedback" data-i18n="form.consentErr">Please confirm your consent.</div>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <button class="btn btn-dark btn-lg w-100" type="submit" data-i18n="form.submit">Send Enquiry</button>
+                    </div>
+                    <div class="col-12">
+                      <div id="cs-form-status" class="alert d-none mb-0" role="status"></div>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+          <p class="small text-secondary mt-3 mb-0">Demo form: after validation it prepares an email to the dealership address. For production, replace the recipient/handler in <code>js/contact-form.js</code> with your CRM or form endpoint.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER SECTION ==================== -->
+  <section id="cs-footer-section" class="cs-section cs-footer-section py-4" data-cs-section="footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>© 2026 IronHaus Dresden</span>
+      <span data-i18n="footer.tagline">Trucks · Construction machinery · Transport vehicles</span>
+    </div>
+  </section>
+
+  <button id="cs-scroll-top" class="cs-scroll-top" type="button" aria-label="Scroll to top">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/image-fallback.js"></script>
+  <script src="js/main-nav.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/inventory.js"></script>
+  <script src="js/similar-slider.js"></script>
+  <script src="js/finance.js"></script>
+  <script src="js/counters.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/contact-form.js"></script>
+  <script src="js/scroll-top.js"></script>
+</body>
+</html>
